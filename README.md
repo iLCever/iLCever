@@ -7,11 +7,11 @@
 <table>
   <thead>
     <tr>
-      <th align="left" width="46%">项目</th>
-      <th align="center"><img src="assets/stars.svg" width="16" alt="" align="center">&nbsp;Stars</th>
-      <th align="center"><img src="assets/forks.svg" width="16" alt="" align="center">&nbsp;Forks</th>
-      <th align="center"><img src="assets/issues.svg" width="16" alt="" align="center">&nbsp;Issues</th>
-      <th align="center"><img src="assets/issues-pr.svg" width="16" alt="" align="center">&nbsp;Pull&nbsp;requests</th>
+      <th align="left" width="380">项目</th>
+      <th align="center" width="96"><img src="assets/stars.svg" width="16" alt="" align="center">&nbsp;Stars</th>
+      <th align="center" width="96"><img src="assets/forks.svg" width="16" alt="" align="center">&nbsp;Forks</th>
+      <th align="center" width="128"><img src="assets/issues.svg" width="16" alt="" align="center">&nbsp;Issues</th>
+      <th align="center" width="146"><img src="assets/issues-pr.svg" width="16" alt="" align="center">&nbsp;Pull&nbsp;requests</th>
     </tr>
   </thead>
   <tbody>
@@ -19,7 +19,7 @@
       <td>
         <img align="left" src="assets/img-control.svg" width="40" alt="">
         <strong><a href="https://github.com/iLCever/img-control">img-control</a></strong>&nbsp; <sub><img width="8" src="assets/lang-typescript.svg" alt=""> TypeScript</sub><br>
-        <sub>轻量图床，粘贴截图生成 Markdown 链接</sub>
+        轻量图床，粘贴截图生成 Markdown 链接
       </td>
       <td align="center"><a href="https://github.com/iLCever/img-control/stargazers"><img src="https://img.shields.io/github/stars/iLCever/img-control?style=flat&amp;label=Stars&amp;labelColor=353e4c&amp;color=bc7717" width="62" alt="img-control Stars"></a></td>
       <td align="center"><a href="https://github.com/iLCever/img-control/forks"><img src="https://img.shields.io/github/forks/iLCever/img-control?style=flat&amp;label=Forks&amp;labelColor=353e4c&amp;color=3078c5" width="62" alt="img-control Forks"></a></td>
@@ -30,7 +30,7 @@
       <td>
         <img align="left" src="assets/fund-dashboard.svg" width="40" alt="">
         <strong><a href="https://github.com/iLCever/fund-dashboard">fund-dashboard</a></strong>&nbsp; <sub><img width="8" src="assets/lang-typescript.svg" alt=""> TypeScript</sub><br>
-        <sub>自选基金看板，盘中看估值，晚间看净值</sub>
+        自选基金看板，盘中看估值，晚间看净值
       </td>
       <td align="center"><a href="https://github.com/iLCever/fund-dashboard/stargazers"><img src="https://img.shields.io/github/stars/iLCever/fund-dashboard?style=flat&amp;label=Stars&amp;labelColor=353e4c&amp;color=bc7717" width="62" alt="fund-dashboard Stars"></a></td>
       <td align="center"><a href="https://github.com/iLCever/fund-dashboard/forks"><img src="https://img.shields.io/github/forks/iLCever/fund-dashboard?style=flat&amp;label=Forks&amp;labelColor=353e4c&amp;color=3078c5" width="62" alt="fund-dashboard Forks"></a></td>
@@ -41,7 +41,7 @@
       <td>
         <img align="left" src="assets/iot-device-management.svg" width="40" alt="">
         <strong><a href="https://github.com/iLCever/iot-device-management">iot-device-management</a></strong>&nbsp; <sub><img width="8" src="assets/lang-java.svg" alt=""> Java</sub><br>
-        <sub>物联网设备分组、状态追踪与离线检测</sub>
+        物联网设备分组、状态追踪与离线检测
       </td>
       <td align="center"><a href="https://github.com/iLCever/iot-device-management/stargazers"><img src="https://img.shields.io/github/stars/iLCever/iot-device-management?style=flat&amp;label=Stars&amp;labelColor=353e4c&amp;color=bc7717" width="62" alt="iot-device-management Stars"></a></td>
       <td align="center"><a href="https://github.com/iLCever/iot-device-management/forks"><img src="https://img.shields.io/github/forks/iLCever/iot-device-management?style=flat&amp;label=Forks&amp;labelColor=353e4c&amp;color=3078c5" width="62" alt="iot-device-management Forks"></a></td>
