@@ -1,6 +1,6 @@
 <img src="https://img.moxiao.de5.net/assets/github/profile/banner.png?v=2331e4b01ab4" width="100%" alt="iLCever · Full-stack Developer — 月夜山城与戴红围巾的白猫">
 
-👋 你好，我是 **iLCever**。平时用 **TypeScript** 和 **Java** 写 Web 应用，最近在折腾 **Cloudflare Workers**。　<sub><a href="https://github.com/iLCever/iLCever/blob/main/MIRROR.md">备用图文版</a></sub>
+👋 你好，我是 **iLCever**。平时用 **TypeScript** 和 **Java** 写 Web 应用，最近在折腾 **Cloudflare Workers**。
 
 ## <img src="https://img.moxiao.de5.net/assets/github/profile/featured.svg?v=d9d150abefb2" width="23" alt=""> 精选项目
 
