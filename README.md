@@ -7,46 +7,51 @@
 <table>
   <thead>
     <tr>
-      <th align="left" width="380">项目</th>
-      <th align="center" width="96"><img src="https://img.moxiao.de5.net/assets/github/profile/stars.svg?v=09487010a724" width="16" alt="" align="center">&nbsp;Stars</th>
-      <th align="center" width="96"><img src="https://img.moxiao.de5.net/assets/github/profile/forks.svg?v=5616dcdfcb46" width="16" alt="" align="center">&nbsp;Forks</th>
-      <th align="center" width="128"><img src="https://img.moxiao.de5.net/assets/github/profile/issues.svg?v=b94b9d9e11cc" width="16" alt="" align="center">&nbsp;Issues</th>
-      <th align="center" width="146"><img src="https://img.moxiao.de5.net/assets/github/profile/issues-pr.svg?v=ad9bd74c4555" width="16" alt="" align="center">&nbsp;Pull&nbsp;requests</th>
+      <th nowrap align="center" width="62">&nbsp;项目&nbsp;</th>
+      <th nowrap align="left" width="245">名称与说明</th>
+      <th nowrap align="center" width="107">语言</th>
+      <th nowrap align="center" width="86">&nbsp;<img src="https://img.moxiao.de5.net/assets/github/profile/stars.svg?v=09487010a724" width="16" alt="" align="absmiddle">&nbsp;Stars&nbsp;</th>
+      <th nowrap align="center" width="86">&nbsp;<img src="https://img.moxiao.de5.net/assets/github/profile/forks.svg?v=5616dcdfcb46" width="16" alt="" align="absmiddle">&nbsp;Forks&nbsp;</th>
+      <th nowrap align="center" width="120">&emsp;<img src="https://img.moxiao.de5.net/assets/github/profile/issues.svg?v=b94b9d9e11cc" width="16" alt="" align="absmiddle">&nbsp;Issues&emsp;</th>
+      <th nowrap align="center" width="140"><img src="https://img.moxiao.de5.net/assets/github/profile/issues-pr.svg?v=ad9bd74c4555" width="16" alt="" align="absmiddle">&nbsp;Pull&nbsp;requests</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>
-        <img align="left" src="https://img.moxiao.de5.net/assets/github/profile/img-control.svg?v=365ba47172fb" width="40" alt="">
-        <strong><a href="https://github.com/iLCever/img-control">img-control</a></strong>&nbsp; <sub><img width="8" src="https://img.moxiao.de5.net/assets/github/profile/lang-typescript.svg?v=d7f9ec158bd6" alt=""> TypeScript</sub><br>
-        轻量图床，粘贴截图生成 Markdown 链接
+      <td nowrap width="62" align="center" valign="middle"><img src="https://img.moxiao.de5.net/assets/github/profile/img-control.svg?v=365ba47172fb" width="36" align="absmiddle" alt=""></td>
+      <td nowrap align="left" valign="middle">
+        <strong><a href="https://github.com/iLCever/img-control">img-control</a></strong><br>
+        轻量图床，截图转 Markdown 链接
       </td>
-      <td align="center"><a href="https://github.com/iLCever/img-control/stargazers"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/stars.svg" width="62" alt="img-control Stars"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/img-control/forks"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/forks.svg" width="62" alt="img-control Forks"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/img-control/issues"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/issues.svg" width="101" alt="img-control open Issues"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/img-control/pulls"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/issues-pr.svg" width="86" alt="img-control open PRs"></a></td>
+      <td nowrap align="left" valign="middle"><img src="https://img.moxiao.de5.net/assets/github/profile/lang-typescript.svg?v=d7f9ec158bd6" width="9" height="9" align="absmiddle" alt="">&nbsp;TypeScript</td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/img-control/stargazers"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/stars.svg" height="20" alt="img-control Stars"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/img-control/forks"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/forks.svg" height="20" alt="img-control Forks"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/img-control/issues"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/issues.svg" height="20" alt="img-control open Issues"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/img-control/pulls"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/img-control/issues-pr.svg" height="20" alt="img-control open PRs"></a></td>
     </tr>
     <tr>
-      <td>
-        <img align="left" src="https://img.moxiao.de5.net/assets/github/profile/fund-dashboard.svg?v=31c77e757180" width="40" alt="">
-        <strong><a href="https://github.com/iLCever/fund-dashboard">fund-dashboard</a></strong>&nbsp; <sub><img width="8" src="https://img.moxiao.de5.net/assets/github/profile/lang-typescript.svg?v=d7f9ec158bd6" alt=""> TypeScript</sub><br>
-        自选基金看板，盘中看估值，晚间看净值
+      <td nowrap width="62" align="center" valign="middle"><img src="https://img.moxiao.de5.net/assets/github/profile/fund-dashboard.svg?v=31c77e757180" width="36" align="absmiddle" alt=""></td>
+      <td nowrap align="left" valign="middle">
+        <strong><a href="https://github.com/iLCever/fund-dashboard">fund-dashboard</a></strong><br>
+        自选基金的盘中估值与晚间净值
       </td>
-      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/stargazers"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/stars.svg" width="62" alt="fund-dashboard Stars"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/forks"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/forks.svg" width="62" alt="fund-dashboard Forks"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/issues"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/issues.svg" width="101" alt="fund-dashboard open Issues"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/pulls"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/issues-pr.svg" width="86" alt="fund-dashboard open PRs"></a></td>
+      <td nowrap align="left" valign="middle"><img src="https://img.moxiao.de5.net/assets/github/profile/lang-typescript.svg?v=d7f9ec158bd6" width="9" height="9" align="absmiddle" alt="">&nbsp;TypeScript</td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/fund-dashboard/stargazers"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/stars.svg" height="20" alt="fund-dashboard Stars"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/fund-dashboard/forks"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/forks.svg" height="20" alt="fund-dashboard Forks"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/fund-dashboard/issues"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/issues.svg" height="20" alt="fund-dashboard open Issues"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/fund-dashboard/pulls"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/fund-dashboard/issues-pr.svg" height="20" alt="fund-dashboard open PRs"></a></td>
     </tr>
     <tr>
-      <td>
-        <img align="left" src="https://img.moxiao.de5.net/assets/github/profile/iot-device-management.svg?v=e3af771feab2" width="40" alt="">
-        <strong><a href="https://github.com/iLCever/iot-device-management">iot-device-management</a></strong>&nbsp; <sub><img width="8" src="https://img.moxiao.de5.net/assets/github/profile/lang-java.svg?v=85f2a31b9446" alt=""> Java</sub><br>
-        物联网设备分组、状态追踪与离线检测
+      <td nowrap width="62" align="center" valign="middle"><img src="https://img.moxiao.de5.net/assets/github/profile/iot-device-management.svg?v=e3af771feab2" width="36" align="absmiddle" alt=""></td>
+      <td nowrap align="left" valign="middle">
+        <strong><a href="https://github.com/iLCever/iot-device-management">iot-device-management</a></strong><br>
+        物联网设备分组、监控与离线检测
       </td>
-      <td align="center"><a href="https://github.com/iLCever/iot-device-management/stargazers"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/stars.svg" width="62" alt="iot-device-management Stars"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/iot-device-management/forks"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/forks.svg" width="62" alt="iot-device-management Forks"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/iot-device-management/issues"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/issues.svg" width="101" alt="iot-device-management open Issues"></a></td>
-      <td align="center"><a href="https://github.com/iLCever/iot-device-management/pulls"><img src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/issues-pr.svg" width="86" alt="iot-device-management open PRs"></a></td>
+      <td nowrap align="left" valign="middle"><img src="https://img.moxiao.de5.net/assets/github/profile/lang-java.svg?v=85f2a31b9446" width="9" height="9" align="absmiddle" alt="">&nbsp;Java</td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/iot-device-management/stargazers"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/stars.svg" height="20" alt="iot-device-management Stars"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/iot-device-management/forks"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/forks.svg" height="20" alt="iot-device-management Forks"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/iot-device-management/issues"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/issues.svg" height="20" alt="iot-device-management open Issues"></a></td>
+      <td nowrap align="center" valign="middle"><a href="https://github.com/iLCever/iot-device-management/pulls"><img align="absmiddle" src="https://img.moxiao.de5.net/assets/github/profile/stats/iot-device-management/issues-pr.svg" height="20" alt="iot-device-management open PRs"></a></td>
     </tr>
   </tbody>
 </table>
