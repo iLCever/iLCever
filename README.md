@@ -7,12 +7,12 @@
 <table>
   <thead>
     <tr>
-      <th nowrap align="center" width="62">&nbsp;项目&nbsp;</th>
-      <th nowrap align="left" width="245">名称与说明</th>
+      <th nowrap align="center" width="63">&nbsp;项目&nbsp;</th>
+      <th nowrap align="left" width="244">名称与说明</th>
       <th nowrap align="center" width="107">语言</th>
-      <th nowrap align="center" width="86">&nbsp;<img src="https://img.moxiao.de5.net/assets/github/profile/stars.svg?v=09487010a724" width="16" alt="" align="absmiddle">&nbsp;Stars&nbsp;</th>
-      <th nowrap align="center" width="86">&nbsp;<img src="https://img.moxiao.de5.net/assets/github/profile/forks.svg?v=5616dcdfcb46" width="16" alt="" align="absmiddle">&nbsp;Forks&nbsp;</th>
-      <th nowrap align="center" width="120">&emsp;<img src="https://img.moxiao.de5.net/assets/github/profile/issues.svg?v=b94b9d9e11cc" width="16" alt="" align="absmiddle">&nbsp;Issues&emsp;</th>
+      <th nowrap align="center" width="84">&nbsp;<img src="https://img.moxiao.de5.net/assets/github/profile/stars.svg?v=09487010a724" width="16" alt="" align="absmiddle">&nbsp;Stars&nbsp;</th>
+      <th nowrap align="center" width="84">&nbsp;<img src="https://img.moxiao.de5.net/assets/github/profile/forks.svg?v=5616dcdfcb46" width="16" alt="" align="absmiddle">&nbsp;Forks&nbsp;</th>
+      <th nowrap align="center" width="124">&emsp;<img src="https://img.moxiao.de5.net/assets/github/profile/issues.svg?v=b94b9d9e11cc" width="16" alt="" align="absmiddle">&nbsp;Issues&emsp;</th>
       <th nowrap align="center" width="140"><img src="https://img.moxiao.de5.net/assets/github/profile/issues-pr.svg?v=ad9bd74c4555" width="16" alt="" align="absmiddle">&nbsp;Pull&nbsp;requests</th>
     </tr>
   </thead>
