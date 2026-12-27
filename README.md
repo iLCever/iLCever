@@ -1,0 +1,63 @@
+<img src="assets/banner.png" width="100%" alt="iLCever · Full-stack Developer — 月夜山城与戴红围巾的白猫">
+
+👋 你好，我是 **iLCever**。平时用 **TypeScript** 和 **Java** 写 Web 应用，最近在折腾 **Cloudflare Workers**。
+
+## <img src="assets/featured.svg" width="23" alt=""> 精选项目
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="46%">项目</th>
+      <th align="center"><img src="assets/stars.svg" width="16" alt="" align="center">&nbsp;Stars</th>
+      <th align="center"><img src="assets/forks.svg" width="16" alt="" align="center">&nbsp;Forks</th>
+      <th align="center"><img src="assets/issues.svg" width="16" alt="" align="center">&nbsp;Issues</th>
+      <th align="center"><img src="assets/issues-pr.svg" width="16" alt="" align="center">&nbsp;Pull&nbsp;requests</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img align="left" src="assets/img-control.svg" width="40" alt="">
+        <strong><a href="https://github.com/iLCever/img-control">img-control</a></strong>&nbsp; <sub><img width="8" src="assets/lang-typescript.svg" alt=""> TypeScript</sub><br>
+        <sub>轻量图床，粘贴截图生成 Markdown 链接</sub>
+      </td>
+      <td align="center"><a href="https://github.com/iLCever/img-control/stargazers"><img src="https://img.shields.io/github/stars/iLCever/img-control?style=flat&amp;label=Stars&amp;labelColor=353e4c&amp;color=bc7717" width="62" alt="img-control Stars"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/img-control/forks"><img src="https://img.shields.io/github/forks/iLCever/img-control?style=flat&amp;label=Forks&amp;labelColor=353e4c&amp;color=3078c5" width="62" alt="img-control Forks"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/img-control/issues"><img src="https://img.shields.io/github/issues/iLCever/img-control?style=flat&amp;label=Issues&amp;labelColor=353e4c&amp;color=248762" width="101" alt="img-control open Issues"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/img-control/pulls"><img src="https://img.shields.io/github/issues-pr/iLCever/img-control?style=flat&amp;label=PRs&amp;labelColor=353e4c&amp;color=8159c7" width="86" alt="img-control open PRs"></a></td>
+    </tr>
+    <tr>
+      <td>
+        <img align="left" src="assets/fund-dashboard.svg" width="40" alt="">
+        <strong><a href="https://github.com/iLCever/fund-dashboard">fund-dashboard</a></strong>&nbsp; <sub><img width="8" src="assets/lang-typescript.svg" alt=""> TypeScript</sub><br>
+        <sub>自选基金看板，盘中看估值，晚间看净值</sub>
+      </td>
+      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/stargazers"><img src="https://img.shields.io/github/stars/iLCever/fund-dashboard?style=flat&amp;label=Stars&amp;labelColor=353e4c&amp;color=bc7717" width="62" alt="fund-dashboard Stars"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/forks"><img src="https://img.shields.io/github/forks/iLCever/fund-dashboard?style=flat&amp;label=Forks&amp;labelColor=353e4c&amp;color=3078c5" width="62" alt="fund-dashboard Forks"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/issues"><img src="https://img.shields.io/github/issues/iLCever/fund-dashboard?style=flat&amp;label=Issues&amp;labelColor=353e4c&amp;color=248762" width="101" alt="fund-dashboard open Issues"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/fund-dashboard/pulls"><img src="https://img.shields.io/github/issues-pr/iLCever/fund-dashboard?style=flat&amp;label=PRs&amp;labelColor=353e4c&amp;color=8159c7" width="86" alt="fund-dashboard open PRs"></a></td>
+    </tr>
+    <tr>
+      <td>
+        <img align="left" src="assets/iot-device-management.svg" width="40" alt="">
+        <strong><a href="https://github.com/iLCever/iot-device-management">iot-device-management</a></strong>&nbsp; <sub><img width="8" src="assets/lang-java.svg" alt=""> Java</sub><br>
+        <sub>物联网设备分组、状态追踪与离线检测</sub>
+      </td>
+      <td align="center"><a href="https://github.com/iLCever/iot-device-management/stargazers"><img src="https://img.shields.io/github/stars/iLCever/iot-device-management?style=flat&amp;label=Stars&amp;labelColor=353e4c&amp;color=bc7717" width="62" alt="iot-device-management Stars"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/iot-device-management/forks"><img src="https://img.shields.io/github/forks/iLCever/iot-device-management?style=flat&amp;label=Forks&amp;labelColor=353e4c&amp;color=3078c5" width="62" alt="iot-device-management Forks"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/iot-device-management/issues"><img src="https://img.shields.io/github/issues/iLCever/iot-device-management?style=flat&amp;label=Issues&amp;labelColor=353e4c&amp;color=248762" width="101" alt="iot-device-management open Issues"></a></td>
+      <td align="center"><a href="https://github.com/iLCever/iot-device-management/pulls"><img src="https://img.shields.io/github/issues-pr/iLCever/iot-device-management?style=flat&amp;label=PRs&amp;labelColor=353e4c&amp;color=8159c7" width="86" alt="iot-device-management open PRs"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+## <img src="assets/tech-stack.svg" width="23" alt=""> 常用技术
+
+<p align="center">
+  <img src="assets/tech/typescript.svg" width="23" alt="" align="center">&nbsp;<strong>TypeScript</strong>&emsp;&emsp;
+  <img src="assets/tech/react.svg" width="26" alt="" align="center">&nbsp;<strong>React</strong>&emsp;&emsp;
+  <img src="assets/tech/vuejs.svg" width="26" alt="" align="center">&nbsp;<strong>Vue.js</strong>&emsp;&emsp;
+  <img src="assets/tech/java.svg" width="30" alt="" align="center">&nbsp;<strong>Java</strong>&emsp;&emsp;
+  <img src="assets/tech/spring.svg" width="25" alt="" align="center">&nbsp;<strong>Spring&nbsp;Boot</strong>&emsp;&emsp;
+  <img src="assets/tech/cloudflare.svg" width="32" alt="" align="center">&nbsp;<strong>Cloudflare</strong>
+</p>
